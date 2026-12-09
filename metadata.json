@@ -1,0 +1,6 @@
+{
+  "name": "PET WORLD — Animal Encyclopedia",
+  "description": "Enciclopedia científica y educativa oficial de PET WORLD para investigar, crear, editar, comparar y exportar fichas de biodiversidad de los cuatro mundos del planeta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
